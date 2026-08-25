@@ -1,0 +1,154 @@
+.TrendsMain{
+    width: 2020px;
+    height: 600px;
+
+    margin-left: 60px;
+    margin-top: 50px;
+
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-family: 'Lexend';
+    font-weight: 700;
+
+    text-align: center;
+    padding-top: 1px;
+    float: left;
+
+    background-color: rgba(255, 255, 255, 0.034);
+    box-shadow: 0 0px 100px rgba(2, 2, 8, 0.281);
+}
+
+.BottomCat{
+    width: 632px;
+    height: 558px;
+
+    margin-left: 60px;
+    margin-top: 50px;
+
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-family: 'Lexend';
+    font-weight: 700;
+
+    text-align: center;
+    float: left;
+
+    background-color: rgba(255, 255, 255, 0.034);
+    box-shadow: 0 0px 100px rgba(2, 2, 8, 0.281);
+}
+
+.TrendsChartWrap{
+    width: 1970px;
+    height: 485px;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+.BottomCatContent{
+    height: 430px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+.ProjectionBody{
+    padding: 10px 8px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ProjectionTile{
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 18px 20px;
+}
+
+.SummaryLabel{
+    display: block;
+    font-family: 'Lexend';
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 6px;
+}
+
+.ProjectionValue{
+    font-family: 'Lexend';
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.ProjectionValue.positive{ color: #6cf577; }
+.ProjectionValue.expense{ color: #ff6b6b; }
+
+.PanelHint{
+    font-family: 'Lexend';
+    font-size: 15px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.45);
+    margin: 4px 0 0 0;
+    line-height: 1.5;
+}
+
+.PanelHint.soft{
+    margin-top: 6px;
+}
+
+.SnapshotBody{
+    padding: 20px 10px;
+    text-align: left;
+}
+
+.SnapshotRow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 18px;
+    margin-bottom: 14px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    font-family: 'Lexend';
+    font-size: 18px;
+    font-weight: 300;
+    color: #b0bdf7;
+}
+
+.SnapshotRow strong{
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.SnapshotRow strong.positive{ color: #6cf577; }
+.SnapshotRow strong.expense{ color: #ff6b6b; }
+
+.SignalItem{
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 22px 18px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.SignalTitle{
+    display: block;
+    font-family: 'Lexend';
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 8px;
+}
+
+.SignalValue{
+    font-family: 'Lexend';
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.SignalValue.positive{ color: #6cf577; }
+.SignalValue.expense{ color: #ff6b6b; }
